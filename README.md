@@ -33,3 +33,10 @@
 本專案已內建 `vercel.json` 靜態部署設定。若需在 Vercel 上即時同步最新內容：
 1. 點擊上方的 **Deploy with Vercel** 按鈕一鍵完成同步部署。
 2. 或登入 [Vercel 控制台 (vercel.com)](https://vercel.com/)，在專案 `fuxing-clubs-island` 的 **Settings > Git** 中連結 GitHub 儲存庫 `buddhaists/fuxing-clubs-island`，之後每一次推送至 `main` 分支皆會自動觸發 Vercel 建置部署。
+
+---
+
+## 🛠️ fsps-clubs 製作技能
+本專案的製作過程（建立社團島網站、背景音樂與音效、測試、PR、GitHub Pages 與 Vercel 部署）已整理成通用的 Claude Code 技能，可套用到其他學校：
+* 技能位置：[`.claude/skills/fsps-clubs/`](.claude/skills/fsps-clubs/)
+* 使用說明：[`.claude/skills/fsps-clubs/使用說明.md`](.claude/skills/fsps-clubs/使用說明.md)

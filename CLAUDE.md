@@ -9,3 +9,4 @@
 - 「復興國小之福星社團翱翔島」：屏東縣復興國民小學 3D 社團探索互動網，純靜態網頁（Three.js），無建置步驟。
 - 主要檔案：`index.html`、`js/app.js`（互動邏輯）、`js/world.js`（3D 場景）、`js/props.js`、`js/data.js`（社團資料）、`js/audio.js`（Web Audio 背景音樂與音效）、`css/style.css`。
 - 部署：GitHub Pages（推送到 `main` 自動部署）與 Vercel（`vercel.json`）。
+- 維護、加音樂音效、測試與部署流程請使用 `fsps-clubs` 技能（`.claude/skills/fsps-clubs/`）。
